@@ -1,0 +1,21 @@
+{
+  "@microsoft/generator-sharepoint": {
+    "plusBeta": false,
+    "isCreatingSolution": true,
+    "nodeVersion": "16.17.0",
+    "sdksVersions": {
+      "@microsoft/microsoft-graph-client": "3.0.2",
+      "@microsoft/teams-js": "2.9.1"
+    },
+    "version": "1.17.3",
+    "libraryName": "employee-update",
+    "libraryId": "d49e807b-3025-4c13-a26a-5d46bb4db920",
+    "environment": "spo",
+    "packageManager": "npm",
+    "solutionName": "employee-update",
+    "solutionShortDescription": "employee-update description",
+    "skipFeatureDeployment": true,
+    "isDomainIsolated": false,
+    "componentType": "webpart"
+  }
+}
